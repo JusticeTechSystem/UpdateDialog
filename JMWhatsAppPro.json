@@ -1,0 +1,26 @@
+{
+    "Title": "Update Available",
+    "versionName": "2147483647",
+    "versionCode": "2.26.40.82",
+    "updateSize": "106 MB",
+    "releaseDate": "Dec 11, 2026",
+    "bannerImage": "",
+    "new": ["Brand new look", "Resume downloads"],
+    "improved": ["Faster update checks"],
+    "fixed": ["Install now shows its progress"],
+    "downloadLink": "https://your-direct-link/app.apk",
+    "downloadLinks": ["https://mirror-one/app.apk", "https://mirror-two/app.apk"],
+    "sha256": "",
+    "rolloutPercent": "100",
+    "snoozeHours": "24",
+    "wifiOnly": "0",
+
+    "theme": "auto",
+    "accentColor": "",
+    "accentColor2": "",
+    "buttonText": "Update now",
+    "forceUpdate": "0",
+    "maxShows": "0",
+    "browserOnly": "0",
+    "debug": "0"
+}

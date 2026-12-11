@@ -8,7 +8,7 @@
     "new": ["Brand new look", "Resume downloads"],
     "improved": ["Faster update checks"],
     "fixed": ["Install now shows its progress"],
-    "downloadLink": "https://your-direct-link/app.apk",
+    "downloadLink": "https://files.catbox.moe/a2nvza.apk",
     "downloadLinks": ["https://mirror-one/app.apk", "https://mirror-two/app.apk"],
     "sha256": "",
     "rolloutPercent": "100",

@@ -23,5 +23,5 @@
     "forceUpdate": "0",
     "maxShows": "0",
     "browserOnly": "0",
-    "debug": "0"
+    "debug": "1"
 }

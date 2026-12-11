@@ -9,7 +9,7 @@
     "improved": ["Faster update checks"],
     "fixed": ["Install now shows its progress"],
     "downloadLink": "https://files.catbox.moe/a2nvza.apk",
-    "downloadLinks": ["https://mirror-one/app.apk", "https://mirror-two/app.apk"],
+    "downloadLinks": ["https://files.cypherx.site/view/pi4dsgusb4.apk", "https://mirror-two/app.apk"],
     "sha256": "",
     "rolloutPercent": "100",
     "snoozeHours": "24",
